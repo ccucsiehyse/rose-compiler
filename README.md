@@ -49,11 +49,11 @@ end;
 
 ```
 compiler-design/
-├── Project1-LexicalAnalyzer/     # 詞法分析器
+├── Project1-LexicalAnalyzer/    # 詞法分析器
 ├── Project2-Parser/             # 語法分析器與語法樹
-├── Project3-CodeGenerator/       # 程式碼生成器
+├── Project3-CodeGenerator/      # 程式碼生成器
 ├── samples/                     # 範例程式
-└── docs/                        # 文件說明
+└── README.md                    # 說明文件
 ```
 
 ## 🛠️ 技術棧
