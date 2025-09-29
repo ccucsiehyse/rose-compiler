@@ -1,0 +1,45 @@
+# ANTLR4 生成的文件
+*.tokens
+*.interp
+*.class
+
+# Java 編譯文件
+*.java.meta
+
+# 編譯輸出目錄
+/build/
+/target/
+
+# IDE 文件
+/.idea/
+/.vscode/
+*.iml
+*.ipr
+*.iws
+
+# 作業系統文件
+.DS_Store
+Thumbs.db
+
+# 可能的密碼或敏感文件
+*.key
+*.pem
+config.ini
+
+# MIPS 模擬器文件
+*.log
+*.debug
+
+# 編輯器備份文件
+*.bak
+*.swp
+*~
+
+# 文檔編譯輸出
+*.aux
+*.log
+*.toc
+*.out
+
+# 但保留重要的 .rose 文件（這是我們的源程式）
+# 和 .asm 文件（這是編譯器輸出）

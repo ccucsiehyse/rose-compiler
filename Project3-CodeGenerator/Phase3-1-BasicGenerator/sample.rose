@@ -1,0 +1,12 @@
+ // A sample Rose program
+procedure is
+declare
+S: integer;
+I: integer;
+begin
+read I;
+S := 0;
+S := S + I;
+write S;
+exit;
+end;

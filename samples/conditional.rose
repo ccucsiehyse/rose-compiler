@@ -1,0 +1,13 @@
+// 條件判斷範例
+procedure is
+declare
+    X: integer;
+begin
+    read X;
+    if X > 0 then
+        write 1;
+    else
+        write 0;
+    end if;
+    exit;
+end;

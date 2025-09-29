@@ -1,0 +1,13 @@
+// 簡單求和程式
+procedure is
+declare
+    A: integer;
+    B: integer;
+    SUM: integer;
+begin
+    read A;
+    read B;
+    SUM := A + B;
+    write SUM;
+    exit;
+end;

@@ -1,0 +1,24 @@
+procedure is
+declare
+    N: integer;
+begin
+    read N;
+    exit;
+end;
+
+//procedure is
+//declare
+//    X: integer;
+//    Y: integer;
+//begin
+//    read X;
+//    if X > 0 then
+//        Y := X + 5;
+//    else
+//        Y := 0;
+//    end if;
+//    for X in 1..10 loop
+//        write X;
+//    end for;
+//    exit;
+//end;
